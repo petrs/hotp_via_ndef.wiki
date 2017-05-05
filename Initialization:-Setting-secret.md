@@ -18,3 +18,7 @@ Note: account name (`crocs@muni.cz` in this example) is usually used in software
 Procedure is similar to loading any other URL and is described on [[Setting payload|Initialization: Setting payload]] page and on following animation.
 
 <a href="https://fi.muni.cz/~xzelina1/videos/?vid=keyWrite" target="_blank"><img src="https://fi.muni.cz/~xzelina1/videos/keyWrite.png" width="200"></a>
+
+After these steps are finished, the card is ready to use.
+
+<a href="https://fi.muni.cz/~xzelina1/videos/?vid=keyRead" target="_blank"><img src="https://fi.muni.cz/~xzelina1/videos/keyRead.png" width="200"></a>
