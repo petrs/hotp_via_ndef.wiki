@@ -23,8 +23,8 @@ Example: for [RFC 4226](https://tools.ietf.org/html/rfc4226#page-32) test secret
 
 Procedure is similar to loading any other URL and is described on [[Setting payload|Initialization: Setting payload]] page and on following animation.
 
-<a href="https://fi.muni.cz/~xzelina1/videos/?vid=keyWrite" target="_blank"><img src="https://fi.muni.cz/~xzelina1/videos/keyWrite.png" width="200"></a>
+<a href="https://fi.muni.cz/~xzelina1/videos/?vid=keyWrite" target="_blank"><img src="https://www.fi.muni.cz/~xzelina1/videos/keyWrite.png" width="200"></a>
 
 After these steps are finished, the card is ready to use.
 
-<a href="https://fi.muni.cz/~xzelina1/videos/?vid=keyRead" target="_blank"><img src="https://fi.muni.cz/~xzelina1/videos/keyRead.png" width="200"></a>
+<a href="https://fi.muni.cz/~xzelina1/videos/?vid=keyRead" target="_blank"><img src="https://www.fi.muni.cz/~xzelina1/videos/keyRead.png" width="200"></a>
