@@ -25,6 +25,8 @@ Procedure is similar to loading any other URL and is described on [[Setting payl
 
 <a href="https://fi.muni.cz/~xzelina1/videos/?vid=keyWrite" target="_blank"><img src="https://www.fi.muni.cz/~xzelina1/videos/keyWrite.png" width="200"></a>
 
+> If you have problem setting secret as URL record, try pasting your OTPauth URL into standard text record. It _should_ work too!
+
 After these steps are finished, the card is ready to use.
 
 <a href="https://fi.muni.cz/~xzelina1/videos/?vid=keyRead" target="_blank"><img src="https://www.fi.muni.cz/~xzelina1/videos/keyRead.png" width="200"></a>
